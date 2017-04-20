@@ -1,1 +1,1 @@
-[[https://github.com/username/bamazon/working-example.jpg]]
+[https://github.com/username/bamazon/working-example.jpg]
